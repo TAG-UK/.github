@@ -1,6 +1,6 @@
 version: 2
 updates:
-  # GitHub Actions
+  # GitHub Actions used by this repository
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -10,43 +10,3 @@ updates:
     labels:
       - "dependencies"
       - "ci"
-
-  # Python (12ABG-Tools)
-  - package-ecosystem: "pip"
-    directory: "/12ABG-Tools"
-    schedule:
-      interval: "weekly"
-    commit-message:
-      prefix: "deps"
-    labels:
-      - "dependencies"
-
-  # Node.js (12ABG-Bot)
-  - package-ecosystem: "npm"
-    directory: "/12ABG-Bot"
-    schedule:
-      interval: "weekly"
-    commit-message:
-      prefix: "deps"
-    labels:
-      - "dependencies"
-
-  # .NET (12ABG-BIS)
-  - package-ecosystem: "nuget"
-    directory: "/12ABG-BIS"
-    schedule:
-      interval: "weekly"
-    commit-message:
-      prefix: "deps"
-    labels:
-      - "dependencies"
-
-  # Hugo (TAG-UK.github.io)
-  - package-ecosystem: "npm"
-    directory: "/TAG-UK.github.io"
-    schedule:
-      interval: "weekly"
-    commit-message:
-      prefix: "deps"
-    labels:
-      - "dependencies"
