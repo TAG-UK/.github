@@ -1,6 +1,6 @@
-# Contributing to UKSFTA
+# Contributing to TAG UK
 
-Thank you for contributing to UKSFTA. This guide covers the standards and
+Thank you for contributing to TAG UK. This guide covers the standards and
 processes for all repositories in the organisation.
 
 ## Prerequisites
@@ -65,11 +65,11 @@ All commits must follow these rules:
 
 | Repository | Language | Standards |
 | --- | --- | --- |
-| UKSFTA-Tools | Python | Type hints, docstrings, ruff formatting |
-| UKSFTA-Bot | JavaScript/Node.js | ESLint, consistent style |
-| UKSFTA-BIS | C# (.NET) | Nullable annotations, XML doc comments |
-| UKSFTA-AOL | Bash | ShellCheck clean, POSIX-compatible where possible |
-| UKSFTA.github.io | Hugo/HTML | Accessibility (WCAG 2.1 AA), semantic HTML |
+| 12ABG-Tools | Python | Type hints, docstrings, ruff formatting |
+| 12ABG-Bot | JavaScript/Node.js | ESLint, consistent style |
+| 12ABG-BIS | C# (.NET) | Nullable annotations, XML doc comments |
+| 12ABG-AOL | Bash | ShellCheck clean, POSIX-compatible where possible |
+| TAG-UK.github.io | Hugo/HTML | Accessibility (WCAG 2.1 AA), semantic HTML |
 
 ### Documentation
 
@@ -90,5 +90,5 @@ By participating, you agree to abide by its terms.
 
 ## Questions?
 
-Open a discussion in the relevant repository or ask in the UKSFTA Discord
+Open a discussion in the relevant repository or ask in the TAG UK Discord
 development channel.

@@ -26,7 +26,7 @@ What actually happened.
 
 ## Environment
 
-- **Repository**: (e.g. UKSFTA-Tools, UKSFTA-Bot)
+- **Repository**: (e.g. 12ABG-Tools, 12ABG-Bot)
 - **Version/Commit**: (e.g. v1.2.3 or commit hash)
 - **OS**: (e.g. Windows 11, Ubuntu 24.04)
 - **Arma 3 Version**: (if applicable)

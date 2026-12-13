@@ -11,9 +11,9 @@ updates:
       - "dependencies"
       - "ci"
 
-  # Python (UKSFTA-Tools)
+  # Python (12ABG-Tools)
   - package-ecosystem: "pip"
-    directory: "/UKSFTA-Tools"
+    directory: "/12ABG-Tools"
     schedule:
       interval: "weekly"
     commit-message:
@@ -21,9 +21,9 @@ updates:
     labels:
       - "dependencies"
 
-  # Node.js (UKSFTA-Bot)
+  # Node.js (12ABG-Bot)
   - package-ecosystem: "npm"
-    directory: "/UKSFTA-Bot"
+    directory: "/12ABG-Bot"
     schedule:
       interval: "weekly"
     commit-message:
@@ -31,9 +31,9 @@ updates:
     labels:
       - "dependencies"
 
-  # .NET (UKSFTA-BIS)
+  # .NET (12ABG-BIS)
   - package-ecosystem: "nuget"
-    directory: "/UKSFTA-BIS"
+    directory: "/12ABG-BIS"
     schedule:
       interval: "weekly"
     commit-message:
@@ -41,9 +41,9 @@ updates:
     labels:
       - "dependencies"
 
-  # Hugo (UKSFTA.github.io)
+  # Hugo (TAG-UK.github.io)
   - package-ecosystem: "npm"
-    directory: "/UKSFTA.github.io"
+    directory: "/TAG-UK.github.io"
     schedule:
       interval: "weekly"
     commit-message:

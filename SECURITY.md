@@ -2,15 +2,15 @@
 
 ## Supported Versions
 
-Security updates apply to the current major version of all UKSFTA projects.
+Security updates apply to the current major version of all TAG UK projects.
 Older versions receive critical fixes only.
 
 | Project | Supported |
 | --- | --- |
-| UKSFTA-Tools | Current release |
-| UKSFTA-Bot | Current release |
-| UKSFTA-BIS | Current release |
-| UKSFTA.github.io | Current deployment |
+| 12ABG-Tools | Current release |
+| 12ABG-Bot | Current release |
+| 12ABG-BIS | Current release |
+| TAG-UK.github.io | Current deployment |
 | All other repos | Best-effort |
 
 ## Reporting a Vulnerability
@@ -22,7 +22,7 @@ public issue.
 
 1. **GitHub Security Advisory** (preferred): Use the "Report a vulnerability"
    button on the Security tab of the affected repository.
-2. **Direct contact**: Message UKSFTA Leadership via Discord or GitHub.
+2. **Direct contact**: Message TAG UK Leadership via Discord or GitHub.
 
 ### What to Include
 
@@ -45,7 +45,7 @@ reporting to release a fix.
 
 ## Security Measures
 
-All UKSFTA repositories enforce:
+All TAG UK repositories enforce:
 
 - GPG-signed commits (where branch protection is enabled)
 - Automated security scanning (CodeQL, Semgrep)
@@ -54,6 +54,6 @@ All UKSFTA repositories enforce:
 
 ## Scope
 
-This policy covers all repositories under the [UKSFTA](https://github.com/UKSFTA)
+This policy covers all repositories under the [TAG UK](https://github.com/TAG-UK)
 organisation. For issues specific to the Arma 3 mod environment (server-side
 only), contact leadership directly.
