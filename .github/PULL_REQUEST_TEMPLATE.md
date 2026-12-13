@@ -1,26 +1,26 @@
 ## Summary
 
-<!-- What does this PR do? One sentence. -->
+<!-- What does this pull request do? One sentence. -->
 
 ## Changes
 
-<!-- Bullet list of what changed. -->
+<!-- List the changes. -->
 
 -
 -
 
-## Related Issues
+## Related issues
 
-<!-- Link issues: fixes #123, relates to #456 -->
+<!-- Link each issue: fixes #123, relates to #456 -->
 
 ## Testing
 
-<!-- How was this tested? Include steps. -->
+<!-- How did you test the change? Give the steps. -->
 
 ## Checklist
 
-- [ ] Commits are GPG-signed
+- [ ] Each commit carries a GPG signature
 - [ ] CI checks pass
-- [ ] Documentation updated (if applicable)
-- [ ] No secrets or credentials in code
-- [ ] Changes are scoped to one logical unit
+- [ ] Documentation covers the change
+- [ ] No secrets or credentials in the code
+- [ ] The change has one purpose

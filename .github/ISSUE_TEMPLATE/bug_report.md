@@ -6,31 +6,31 @@ labels: bug
 assignees: ''
 ---
 
-## Describe the Bug
+## Describe the bug
 
-A clear description of what the bug is.
+Give a clear summary of the defect.
 
-## Steps to Reproduce
+## Steps to reproduce
 
 1. Go to '...'
 2. Run '...'
-3. See error
+3. Note the error
 
-## Expected Behaviour
+## Expected behaviour
 
-What you expected to happen.
+What did you expect?
 
-## Actual Behaviour
+## Actual behaviour
 
-What actually happened.
+What happened?
 
 ## Environment
 
-- **Repository**: (e.g. 12ABG-Tools, 12ABG-Bot)
-- **Version/Commit**: (e.g. v1.2.3 or commit hash)
-- **OS**: (e.g. Windows 11, Ubuntu 24.04)
-- **Arma 3 Version**: (if applicable)
+- **Repository**: (for example 12ABG-Tools, 12ABG-Mods)
+- **Version or commit**: (for example v1.2.3 or a commit hash)
+- **Operating system**: (for example Windows 11, Ubuntu 24.04)
+- **Arma 3 version**: (where it applies)
 
-## Additional Context
+## Additional context
 
-Logs, screenshots, or other information that may help.
+Add logs, screenshots or other data that can help.

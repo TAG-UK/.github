@@ -1,6 +1,6 @@
 ---
 name: Feature Request
-about: Suggest a new feature or improvement
+about: Suggest a new feature or an improvement
 title: "[FEATURE] "
 labels: enhancement
 assignees: ''
@@ -8,16 +8,16 @@ assignees: ''
 
 ## Problem
 
-What problem does this solve? Is it related to a frustration?
+Which problem does this change solve? Which task is hard today?
 
-## Proposed Solution
+## Proposed solution
 
-Describe the solution you'd like.
+Describe the result that you want.
 
-## Alternatives Considered
+## Alternatives
 
-Any alternative solutions or workarounds you've considered.
+List other solutions or workarounds that you considered.
 
-## Additional Context
+## Additional context
 
-Mockups, examples, or references that help explain the request.
+Add mockups, examples or references that explain the request.

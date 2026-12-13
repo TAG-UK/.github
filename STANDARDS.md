@@ -1,130 +1,127 @@
 # TAG UK Development Standards
 
 Technical standards for all TAG UK repositories. This document covers code,
-licensing, assets, and publishing. For contribution process, see
-[CONTRIBUTING.md](CONTRIBUTING.md). For security, see [SECURITY.md](SECURITY.md).
+licences, assets and releases. The contribution process is in
+[CONTRIBUTING.md](CONTRIBUTING.md) and the security policy is in
+[SECURITY.md](SECURITY.md).
 
-## Code Standards
+## Code standards
 
-### General
-
-- Write clear, self-documenting code.
-- Comment **why**, not what.
-- No dead code, commented-out code, or debug artefacts.
-- No secrets, credentials, or API keys in code.
+- Write clear code that explains itself.
+- Comment why, not what.
+- No dead code, commented-out code or debug output.
+- No secrets, credentials or API keys in code.
 - British English in all documentation and comments (defence, colour, behaviour).
 
-### Commit Standards
+### Commits
 
-All commits must be GPG-signed. Format per [CONTRIBUTING.md](CONTRIBUTING.md):
+The maintainer signs every commit with a GPG key. The format is in
+[CONTRIBUTING.md](CONTRIBUTING.md):
 
 - Subject: imperative mood, under 72 characters, no full stop.
-- Body: what and why, not how. Wrap at 72 characters.
-- Reference issues where applicable.
+- Body: what changed and why, not how. Wrap at 72 characters.
+- Link the issue where one exists.
 
-### Language Standards
+### Languages
 
 | Language | Standards |
 | --- | --- |
+| Rust | cargo fmt, cargo clippy with no warning, cargo test, Cargo.lock in the repository |
+| SQF and Arma config | HEMTT build, config style check, SQF validator |
 | Python | Type hints, docstrings, ruff formatting, pyproject.toml |
-| JavaScript/TypeScript | ESLint, consistent style, .nvmrc for Node version |
-| C# (.NET) | Nullable annotations, XML doc comments, .editorconfig |
-| Bash | ShellCheck clean, POSIX-compatible where possible |
-| Hugo/HTML | WCAG 2.1 AA, semantic HTML, alt text on all images |
+| Web work | WCAG 2.1 AA, semantic HTML, alt text on each image |
 
 ## Licensing
 
-TAG UK uses three licence types. Each repository must have a `LICENSE` file in
+TAG UK uses three licence types. Each repository holds a `LICENSE` file in
 its root.
 
-### Arma 3 Mods and Assets
+### Arma 3 mods and assets
 
-Use the **Arma Public License (APL)** for all Arma 3 mods, maps, templates,
-scripts, and Zeus content.
+Use the **Arma Public License (APL)** for all Arma 3 mods, maps, templates
+and scripts.
 
-- Attribution required.
+- The licence requires attribution.
 - Noncommercial use only.
-- Applies to: 12ABG-Mods, 12ABG-Maps, 12ABG-Template, 12ABG-Scripts,
-  12ABG-Zeus, 12ABG-COP.
+- Applies to 12ABG-Mods, 12ABG-Maps, 12ABG-Scripts and 12ABG-Template.
 
 Reference: https://www.bohemia.net/community/licenses/arma-public-license
 
-### Software and Tooling
+### Software and tooling
 
-Use **MIT** for all non-Arma software: bots, libraries, DevOps tooling, web
-portals.
+Use **MIT** for software that is not Arma content: bots, libraries, DevOps
+tooling and web services.
 
-- Permissive. Allows reuse by other communities.
-- Attribution required (included in licence text).
-- Applies to: 12ABG-Tools, 12ABG-Bot, 12ABG-BIS, TAG-UK.github.io.
+- Permissive. It allows reuse by other communities.
+- It needs attribution, which the licence text includes.
+- Applies to 12ABG-Tools and this `.github` repository.
 
-### Forked Software
+### Forks
 
-Forks retain the **original licence**. Do not re-licence forks.
+A fork keeps the **original licence**. Do not re-licence a fork.
 
-- 12ABG-AOL: GPL-2.0 (forked, cannot re-licence).
+### New repositories
 
-### Adding New Repositories
+Choose the licence before you create the repository:
 
-Choose the licence before creating the repo:
-
-| Content Type | Licence |
+| Content | Licence |
 | --- | --- |
-| Arma 3 mod, map, or asset | APL |
-| Software, library, or tool | MIT |
-| Fork of existing project | Original licence |
+| Arma 3 mod, map or asset | APL |
+| Software, library or tool | MIT |
+| Fork of an existing project | Original licence |
 
-## Asset Ownership
+## Asset ownership
 
-### 12ABG-Created Assets
+### Unit assets
 
-All code, mods, maps, templates, and scripts created by TAG UK members are
-owned by the TAG UK development team. They are published under the licence
-stated in the repository's `LICENSE` file.
+The TAG UK development team owns all code, mods, maps, templates and
+scripts that its members create. The repository `LICENSE` file states the
+licence terms.
 
-### Third-Party Assets
+### Third-party assets
 
-Do not commit third-party assets (RHS, CUP, 3CB, BAF, etc.) to TAG
-repositories. Reference them as dependencies or requirements:
+Do not commit third-party assets (RHS, CUP, 3CB, BAF) to a TAG repository.
+Reference them as dependencies:
 
-- In README: list required third-party mods with links.
-- In code: use CfgPatches `requiredAddons` for Arma dependencies.
-- Never include third-party PBOs, textures, or models.
+- In the README, list each required mod with a link.
+- In code, use CfgPatches `requiredAddons` for Arma dependencies.
+- Never include third-party PBOs, textures or models.
 
-### Asset Provenance
+### Provenance
 
-When adding assets to a repository, document their origin:
+Document the origin when you add an asset:
 
-- Who created them.
-- When they were created.
-- Which third-party assets they depend on.
+- Who created it.
+- When they created it.
+- Which third-party assets it needs.
 - Which licence applies.
 
-## Publishing and Releases
+## Publishing and releases
 
 ### Versioning
 
 Use [Semantic Versioning](https://semver.org/) for all software:
 
-- **MAJOR** (X.0.0): Breaking changes to APIs or file formats.
-- **MINOR** (0.X.0): New features, backwards-compatible.
-- **PATCH** (0.0.X): Bug fixes, no API changes.
+- **MAJOR** (X.0.0): a change that breaks an API or a file format.
+- **MINOR** (0.X.0): a new feature that keeps compatibility.
+- **PATCH** (0.0.X): a bug fix with no API change.
 
-Arma mods may use Arma 3 version conventions where appropriate (e.g., game
-version compatibility).
+An Arma mod may use the Arma 3 version scheme where that fits the game
+version.
 
-### Release Process
+### Release process
 
-1. All CI checks must pass before release.
+1. Make sure that all CI checks pass.
 2. Create a GitHub release with:
-   - Tag matching the version number.
-   - Release notes summarising changes.
-   - Built artefacts attached (where applicable).
-3. Releases are signed where the build pipeline supports it.
+   - A tag that matches the version number.
+   - Release notes that summarise the changes.
+   - The built artefacts, where the project has them.
+3. Sign the release where the build pipeline supports a signature.
 
 ### Changelogs
 
-Maintain a `CHANGELOG.md` in each repository that makes releases. Format:
+Keep a `CHANGELOG.md` in each repository that makes releases. Use this
+format:
 
 ```
 ## [version] - YYYY-MM-DD
@@ -133,7 +130,7 @@ Maintain a `CHANGELOG.md` in each repository that makes releases. Format:
 - New features.
 
 ### Changed
-- Changes to existing functionality.
+- Changes to existing behaviour.
 
 ### Fixed
 - Bug fixes.
@@ -142,46 +139,47 @@ Maintain a `CHANGELOG.md` in each repository that makes releases. Format:
 - Removed features.
 ```
 
-## CI/CD Expectations
+## CI expectations
 
-All repositories must have:
+Every repository runs these checks:
 
-- **CodeQL** analysis (or equivalent SAST) on push and PR.
-- **Gitleaks** secrets scanning on push and PR.
-- **Branch protection** on the default branch (required reviews, no force push).
+- CodeQL analysis, or a similar static analysis, on each push and pull request.
+- TruffleHog secret scanning on each push and pull request.
+- A GPG signature on every commit to `main`.
+- CI checks that pass before a merge.
+- A maintainer review of each change before it lands.
 
-Additional checks by repository type:
+Checks by repository:
 
-| Repository | Additional CI |
+| Repository | Checks |
 | --- | --- |
-| 12ABG-Tools | ruff lint, pytest |
-| 12ABG-Bot | ESLint, npm test |
-| 12ABG-BIS | dotnet build, dotnet test |
-| 12ABG-AOL | ShellCheck, Bats tests |
-| TAG-UK.github.io | Hugo build, HTML validation, axe accessibility |
+| 12ABG-Tools | cargo fmt, cargo clippy, cargo test, markdownlint, ShellCheck |
+| 12ABG-Mods | HEMTT build, config audit, SQF validation, markdownlint |
+| 12ABG-Maps | HEMTT build, config audit, SQF validation, markdownlint |
+| 12ABG-Scripts | HEMTT build, config audit, SQF validation, markdownlint |
+| 12ABG-Template | Python validation, HEMTT build, markdownlint |
 
 ## Documentation
 
-Every repository must have:
+Every repository holds:
 
-- **README.md**: What it does, how to use it, how to contribute.
-- **LICENSE**: The licence file.
-- **AGENTS.md** (where applicable): AI agent instructions for the repository.
+- **README.md**: what the project does, how to use it and how to contribute.
+- **LICENSE**: the licence file.
 
-Optional but recommended:
+Recommended:
 
-- **CHANGELOG.md**: Release history.
-- **CONTRIBUTING.md**: Override or extend org-level guidelines.
-- **.github/ISSUE_TEMPLATE/**: Custom issue templates.
+- **CHANGELOG.md**: release history.
+- **AGENTS.md**: instructions for AI agents that work in the repository.
+- **CONTRIBUTING.md**: a local extension of the organisation guide.
+- **.github/ISSUE_TEMPLATE/**: issue templates for the project.
 
 ## Enforcement
 
-These standards are enforced through:
+The maintainer enforces these standards with:
 
-- Branch protection rules (require reviews, status checks).
-- CI pipelines (linting, testing, security scanning).
-- CODEOWNERS (review requirements).
-- Pull request reviews (manual verification).
+- CI pipelines for lint, test and security scan.
+- CODEOWNERS, which names the maintainer as owner of each path.
+- A review of each pull request.
 
-Non-compliant pull requests will not be merged. Repeated violations may result
-in loss of commit access.
+The maintainer does not merge a pull request that breaks these standards.
+Repeated breaches can remove commit access.

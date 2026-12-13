@@ -1,59 +1,58 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-Security updates apply to the current major version of all TAG UK projects.
-Older versions receive critical fixes only.
+The unit supports the current release of each project. An older release
+gets critical fixes only.
 
-| Project | Supported |
+| Project | Support |
 | --- | --- |
 | 12ABG-Tools | Current release |
-| 12ABG-Bot | Current release |
-| 12ABG-BIS | Current release |
-| TAG-UK.github.io | Current deployment |
-| All other repos | Best-effort |
+| 12ABG-Mods | Current release |
+| 12ABG-Maps | Current release |
+| 12ABG-Scripts | Current release |
+| 12ABG-Template | Current release |
 
-## Reporting a Vulnerability
+## Report a vulnerability
 
-We take security seriously. If you discover a vulnerability, do **not** open a
-public issue.
+Do not open a public issue for a security defect.
 
-### How to Report
+### Where to report
 
-1. **GitHub Security Advisory** (preferred): Use the "Report a vulnerability"
-   button on the Security tab of the affected repository.
-2. **Direct contact**: Message TAG UK Leadership via Discord or GitHub.
+1. **GitHub security advisory** (preferred): select "Report a vulnerability" on the Security tab of the affected repository.
+2. **Direct contact**: message TAG UK Leadership on Discord or GitHub.
 
-### What to Include
+### What to include
 
-- Description of the vulnerability
-- Steps to reproduce
-- Potential impact
-- Suggested fix (if any)
+- A summary of the defect.
+- The steps that reproduce the defect.
+- The effect on users or data.
+- A suggested fix, where you have one.
 
-### Response Timeline
+### Response timeline
 
-- **Acknowledgement**: Within 48 hours
-- **Triage**: Within 7 days
-- **Fix or mitigation**: Depends on severity, typically within 30 days
+- **Acknowledgement**: within 48 hours.
+- **Triage**: within 7 days.
+- **Fix or mitigation**: within 30 days for most defects, and sooner for a severe defect.
 
-### Disclosure Policy
+### Disclosure policy
 
-We follow coordinated disclosure. We will work with you to understand and
-address the issue before any public disclosure. We request 90 days from
-reporting to release a fix.
+We follow coordinated disclosure. We work with you to understand and
+correct the issue before public disclosure. We ask for 90 days from the
+report date to release a fix.
 
-## Security Measures
+## Security measures
 
-All TAG UK repositories enforce:
+The organisation uses these controls:
 
-- GPG-signed commits (where branch protection is enabled)
-- Automated security scanning (CodeQL, Semgrep)
-- Branch protection rules on default branches
-- Dependency updates via Dependabot
+- A GPG signature on every commit to `main`.
+- CI checks that must pass before a merge.
+- A maintainer review of each change before it lands.
+- Automated scanning with CodeQL and TruffleHog.
+- Dependabot updates for dependencies.
 
 ## Scope
 
-This policy covers all repositories under the [TAG UK](https://github.com/TAG-UK)
-organisation. For issues specific to the Arma 3 mod environment (server-side
-only), contact leadership directly.
+This policy covers all repositories in the [TAG UK](https://github.com/TAG-UK)
+organisation. For a defect in the Arma 3 server environment, contact
+leadership directly.

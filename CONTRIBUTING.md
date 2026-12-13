@@ -1,94 +1,98 @@
 # Contributing to TAG UK
 
-Thank you for contributing to TAG UK. This guide covers the standards and
-processes for all repositories in the organisation.
+This guide covers the process and the standards for all repositories in
+the TAG UK organisation. The unit has one maintainer, who reviews every
+change.
 
 ## Prerequisites
 
-1. A GitHub account with two-factor authentication enabled.
-2. GPG key added to your GitHub account (for signed commits).
-3. Familiarity with the repository's AGENTS.md (where present).
+1. A GitHub account with two-factor authentication.
+2. A GPG key that you add to your GitHub account, for commit signatures.
+3. A read of the repository `AGENTS.md`, where the repository has one.
 
-## Getting Started
+## Get started
 
-1. Fork the repository or create a branch from `main`.
-2. Make your changes in small, focused commits.
-3. Each commit must be GPG-signed.
+1. Fork the repository, or make a branch from `main`.
+2. Make your change in small commits, each with one purpose.
+3. Sign every commit with your GPG key.
 4. Open a pull request against `main`.
+5. Wait for the maintainer to review the change.
 
-## Commit Standards
+## Commit standards
 
-All commits must follow these rules:
+- **Subject**: imperative mood, under 72 characters, no full stop.
+- **Body**: state what changed and why. Wrap at 72 characters.
+- **Signature**: every commit carries a GPG signature from your key.
+- **Link**: give the issue number where one exists, for example `fixes #123`.
 
-- **Subject line**: Imperative mood, under 72 characters, no full stop.
-  - Good: `add input validation for user reports`
-  - Bad: `Fixed the bug` / `Update README.md`
-- **Body**: Explain what and why, not how. Wrap at 72 characters.
-- **Signed**: Every commit must have a GPG signature (`git commit -S`).
-- **Linked**: Reference the issue number where applicable (`fixes #123`).
-
-### Commit Format
+Good and bad subjects:
 
 ```
-<short summary under 72 chars>
+add input validation for user reports
+Fixed the bug
+Update README.md
+```
 
-<optional body, wrapped at 72 chars>
+### Commit format
+
+```
+<short summary under 72 characters>
+
+<optional body, wrapped at 72 characters>
 
 <optional footer: fixes #issue, per standard ref>
 ```
 
-## Pull Request Process
+## Pull requests
 
-1. Fill in the PR template completely.
-2. Ensure all CI checks pass.
-3. Request at least one review from a maintainer.
-4. Address review feedback with new commits (do not force-push during review).
-5. Squash and merge once approved.
+1. Fill in the pull request template.
+2. Make sure that all CI checks pass.
+3. The maintainer reviews the change. Answer each comment with a new commit.
+4. Do not force-push while the review is open.
+5. The maintainer squash-merges the change after approval.
 
-### PR Requirements
+### Requirements
 
-- One logical change per PR. Do not bundle unrelated changes.
-- Include tests for new functionality.
-- Update documentation where applicable.
-- No merge conflicts with `main`.
+- One logical change per pull request.
+- Include tests for new behaviour.
+- Update documentation that your change affects.
+- Resolve all conflicts with `main` before you ask for a review.
 
-## Code Standards
+## Code standards
 
-### General
+- Write clear code that explains itself.
+- Comment why, not what.
+- No dead code, commented-out code or debug output.
+- No secrets, credentials or API keys in code.
 
-- Write clear, self-documenting code.
-- Comment **why**, not what.
-- No dead code, commented-out code, or debug artefacts.
-- No secrets, credentials, or API keys in code.
+### By repository
 
-### Language-Specific
-
-| Repository | Language | Standards |
+| Repository | Language | Checks |
 | --- | --- | --- |
-| 12ABG-Tools | Python | Type hints, docstrings, ruff formatting |
-| 12ABG-Bot | JavaScript/Node.js | ESLint, consistent style |
-| 12ABG-BIS | C# (.NET) | Nullable annotations, XML doc comments |
-| 12ABG-AOL | Bash | ShellCheck clean, POSIX-compatible where possible |
-| TAG-UK.github.io | Hugo/HTML | Accessibility (WCAG 2.1 AA), semantic HTML |
+| 12ABG-Tools | Rust | cargo fmt, cargo clippy, cargo test |
+| 12ABG-Mods | SQF and config | HEMTT build, config audit, SQF validation |
+| 12ABG-Maps | SQF and config | HEMTT build, config audit, SQF validation |
+| 12ABG-Scripts | SQF and config | HEMTT build, config audit, SQF validation |
+| 12ABG-Template | Python and config | Python validation, HEMTT build |
 
 ### Documentation
 
 - Use British English spelling (defence, colour, behaviour).
-- Write in plain language. Avoid jargon where a simple term works.
-- Keep READMEs focused: what it does, how to use it, how to contribute.
+- Write in plain language. Use a simple term where one works.
+- Keep a README to three points: what the project does, how to use it and how to contribute.
 
-## Issue Guidelines
+## Issues
 
-- Use the provided issue templates.
-- Be specific: steps to reproduce, expected behaviour, actual behaviour.
-- Label issues appropriately (bug, enhancement, documentation, etc.).
+- Use the issue templates.
+- Give the steps that reproduce the defect, the expected result and the actual result.
+- Add a label: bug, enhancement, documentation or another suitable label.
 
-## Code of Conduct
+## Community code
 
-This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md).
-By participating, you agree to abide by its terms.
+This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
+By taking part, you agree to its terms.
 
-## Questions?
+## Questions
 
-Open a discussion in the relevant repository or ask in the TAG UK Discord
+Open a discussion in the repository, or ask in the TAG UK Discord
 development channel.
