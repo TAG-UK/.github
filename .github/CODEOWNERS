@@ -1,20 +1,5 @@
 # Code Owners for TAG UK
 # https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 
-# Default: all repos
+# Default: every file in this repository
 * @MBarkerUK
-
-# Tools and DevOps
-12ABG-Tools/ @MBarkerUK
-
-# Discord Bot
-12ABG-Bot/ @MBarkerUK
-
-# BI File Format Library
-12ABG-BIS/ @MBarkerUK
-
-# Arma 3 Linux Helper
-12ABG-AOL/ @MBarkerUK
-
-# Organisation Portal
-TAG-UK.github.io/ @MBarkerUK
