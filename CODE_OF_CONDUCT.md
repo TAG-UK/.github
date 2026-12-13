@@ -54,7 +54,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
 reported to the community leaders responsible for enforcement via GitHub
-direct message or through the UKSFTA Discord leadership channel.
+direct message or through the TAG UK Discord leadership channel.
 
 All complaints will be reviewed and investigated promptly and fairly.
 

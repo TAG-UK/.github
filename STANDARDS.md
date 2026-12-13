@@ -1,6 +1,6 @@
-# UKSFTA Development Standards
+# TAG UK Development Standards
 
-Technical standards for all UKSFTA repositories. This document covers code,
+Technical standards for all TAG UK repositories. This document covers code,
 licensing, assets, and publishing. For contribution process, see
 [CONTRIBUTING.md](CONTRIBUTING.md). For security, see [SECURITY.md](SECURITY.md).
 
@@ -34,7 +34,7 @@ All commits must be GPG-signed. Format per [CONTRIBUTING.md](CONTRIBUTING.md):
 
 ## Licensing
 
-UKSFTA uses three licence types. Each repository must have a `LICENSE` file in
+TAG UK uses three licence types. Each repository must have a `LICENSE` file in
 its root.
 
 ### Arma 3 Mods and Assets
@@ -44,8 +44,8 @@ scripts, and Zeus content.
 
 - Attribution required.
 - Noncommercial use only.
-- Applies to: UKSFTA-Mods, UKSFTA-Maps, UKSFTA-Template, UKSFTA-Scripts,
-  UKSFTA-Zeus, UKSFTA-COP.
+- Applies to: 12ABG-Mods, 12ABG-Maps, 12ABG-Template, 12ABG-Scripts,
+  12ABG-Zeus, 12ABG-COP.
 
 Reference: https://www.bohemia.net/community/licenses/arma-public-license
 
@@ -56,13 +56,13 @@ portals.
 
 - Permissive. Allows reuse by other communities.
 - Attribution required (included in licence text).
-- Applies to: UKSFTA-Tools, UKSFTA-Bot, UKSFTA-BIS, UKSFTA.github.io.
+- Applies to: 12ABG-Tools, 12ABG-Bot, 12ABG-BIS, TAG-UK.github.io.
 
 ### Forked Software
 
 Forks retain the **original licence**. Do not re-licence forks.
 
-- UKSFTA-AOL: GPL-2.0 (forked, cannot re-licence).
+- 12ABG-AOL: GPL-2.0 (forked, cannot re-licence).
 
 ### Adding New Repositories
 
@@ -76,15 +76,15 @@ Choose the licence before creating the repo:
 
 ## Asset Ownership
 
-### UKSFTA-Created Assets
+### 12ABG-Created Assets
 
-All code, mods, maps, templates, and scripts created by UKSFTA members are
-owned by the UKSFTA development team. They are published under the licence
+All code, mods, maps, templates, and scripts created by TAG UK members are
+owned by the TAG UK development team. They are published under the licence
 stated in the repository's `LICENSE` file.
 
 ### Third-Party Assets
 
-Do not commit third-party assets (RHS, CUP, 3CB, BAF, etc.) to UKSFTA
+Do not commit third-party assets (RHS, CUP, 3CB, BAF, etc.) to TAG
 repositories. Reference them as dependencies or requirements:
 
 - In README: list required third-party mods with links.
@@ -154,11 +154,11 @@ Additional checks by repository type:
 
 | Repository | Additional CI |
 | --- | --- |
-| UKSFTA-Tools | ruff lint, pytest |
-| UKSFTA-Bot | ESLint, npm test |
-| UKSFTA-BIS | dotnet build, dotnet test |
-| UKSFTA-AOL | ShellCheck, Bats tests |
-| UKSFTA.github.io | Hugo build, HTML validation, axe accessibility |
+| 12ABG-Tools | ruff lint, pytest |
+| 12ABG-Bot | ESLint, npm test |
+| 12ABG-BIS | dotnet build, dotnet test |
+| 12ABG-AOL | ShellCheck, Bats tests |
+| TAG-UK.github.io | Hugo build, HTML validation, axe accessibility |
 
 ## Documentation
 
